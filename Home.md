@@ -8,3 +8,13 @@ This website is created mainly for educational and non-commercial use only. It i
 * Pfizer-BioNTech
 * AstraZeneca
 * Sinovac
+
+
+# Symptoms of Covid-19
+
+* Fever
+* Sore throat 
+* Headaches 
+* Coughing
+* Breathing difficulties 
+* Loss sense of taste and smell
