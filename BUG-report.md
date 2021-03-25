@@ -8,6 +8,6 @@ Menu 1 Page Menu Navigation Error, Theres no feedback for the user to know the n
 * Page 4 Html
 
 ## Pages missing content:
-* Symptoms of COVID-19
-* Details of vaccines
-* After effect of COVID-19
+*** Symptoms of COVID-19**
+*** Details of vaccines**
+*** After effect of COVID-19**
